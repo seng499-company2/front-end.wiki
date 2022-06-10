@@ -1,10 +1,12 @@
-# Frameworks
+# Framework
 Next.JS
 
 # Libraries
-Chakra-UI
+- Chakra-UI
+- Formik
+- React-Icons
 
 # CI/CD
-Docker + Cloud Providers?
-
-Vercel?
+- GitHub Actions
+- Docker
+- Google Cloud Run
